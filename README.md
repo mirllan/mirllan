@@ -1,7 +1,7 @@
 <img src="./banner.svg" width="100%" alt="Edilson Mirllan Suárez Gutiérrez — Datos, automatización e IA"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=640&lines=Automatizo+procesos+con+n8n+%2B+IA+%2B+WhatsApp;Construyo+tableros+en+Power+BI+que+se+actualizan+solos;Escribo+y+optimizo+SQL+en+PostgreSQL" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=800&lines=Automatizo+procesos+con+n8n+%2B+IA+%2B+WhatsApp;Construyo+tableros+en+Power+BI+que+se+actualizan+solos;Escribo+y+optimizo+SQL+en+PostgreSQL" alt="Typing SVG"/>
 </p>
 
 <p align="center">
