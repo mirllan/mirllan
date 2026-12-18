@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=190&section=header&text=Edilson%20Mirllan%20Su%C3%A1rez&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Automatizaci%C3%B3n%20%C2%B7%20Datos%20%C2%B7%20IA%20aplicada&descSize=18&descAlignY=58" width="100%" alt="Encabezado"/>
+<img src="./banner.svg" width="100%" alt="Edilson Mirllan Suárez Gutiérrez — Datos, automatización e IA"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=640&lines=Automatizo+procesos+con+n8n+%2B+IA+%2B+WhatsApp;Construyo+tableros+en+Power+BI+que+se+actualizan+solos;Escribo+y+optimizo+SQL+en+PostgreSQL" alt="Typing SVG"/>
@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Bogot%C3%A1%2C%20Colombia-0f172a?style=flat-square&logo=googlemaps&logoColor=0ea5e9" alt="Ubicación"/>
   <img src="https://img.shields.io/badge/Disponibilidad-inmediata-16a34a?style=flat-square" alt="Disponibilidad"/>
-  <img src="https://img.shields.io/badge/Ingl%C3%A9s-B2-1e3a8a?style=flat-square" alt="Inglés B2"/>
+  <img src="https://img.shields.io/badge/Ingl%C3%A9s-B1-1e3a8a?style=flat-square" alt="Inglés B1"/>
 </p>
 
 ---
@@ -67,5 +67,3 @@ desarrollo:      Python (procesamiento de datos, integraciones) · JavaScript ·
 
 - **Ingeniería de Software** — Uninpahu (en curso, finaliza en 2027)
 - **Tecnólogo en Desarrollo de Software** — Uninpahu (2026)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Pie"/>
